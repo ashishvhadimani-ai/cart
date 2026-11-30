@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshBasket - Your Everyday Grocery Store</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <div class="logo-icon">FB</div>
+        <span>FreshBasket</span>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="nav-search">
+          <input type="text" placeholder="Search products...">
+        </div>
+        <a href="wishlist.html" class="nav-icon" title="Wishlist">❤️</a>
+        <a href="cart.html" class="nav-icon" title="Cart">🛒</a>
+        <a href="login.html" class="nav-icon" title="Account">👤</a>
+        <button class="nav-mobile-btn" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Cart Badge -->
+  <span class="cart-count"></span>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=1200&h=800&fit=crop" alt="Fresh groceries" class="hero-image">
+    <div class="hero-content">
+      <span class="hero-badge">Today's Special Offers</span>
+      <h1>Freshness Delivered to Your Doorstep</h1>
+      <p>Shop fresh groceries, everyday essentials and your favourite products at the best prices.</p>
+      <div class="hero-actions">
+        <a href="shop.html" class="btn btn-primary">Shop Now</a>
+        <a href="categories.html" class="btn btn-secondary">Explore Categories</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Today's Special / Flash Sale -->
+  <section class="section special-offers">
+    <div class="container">
+      <div class="offer-header">
+        <div class="section-title">
+          <h2>Today's Special</h2>
+          <p>Limited time deals on your favourite items</p>
+        </div>
+        <div class="flash-countdown">
+          <div class="countdown-item"><span class="number" id="flash-hours">00</span><span class="label">Hours</span></div>
+          <div class="countdown-item"><span class="number" id="flash-minutes">00</span><span class="label">Minutes</span></div>
+          <div class="countdown-item"><span class="number" id="flash-seconds">00</span><span class="label">Seconds</span></div>
+        </div>
+      </div>
+      <div class="product-grid" id="trending-products"></div>
+    </div>
+  </section>
+
+  <!-- Bestselling Groceries -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Best-Selling Groceries</h2>
+        <p>Most loved products by our customers</p>
+      </div>
+      <div class="product-grid" id="bestseller-products"></div>
+    </div>
+  </section>
+
+  <!-- New Arrivals -->
+  <section class="section" style="background: var(--background-light);">
+    <div class="container">
+      <div class="section-title">
+        <h2>New Arrivals</h2>
+        <p>Freshly added to our store</p>
+      </div>
+      <div class="product-grid" id="new-arrivals"></div>
+    </div>
+  </section>
+
+  <!-- Featured Categories -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Featured Categories</h2>
+        <p>Shop by category</p>
+      </div>
+      <div class="categories-grid" id="category-cards"></div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Customer Reviews</h2>
+        <p>What our customers say about us</p>
+      </div>
+      <div class="reviews-grid" id="customer-reviews"></div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="container">
+      <h3>Subscribe to Our Newsletter</h3>
+      <p>Get the latest offers and discounts delivered to your inbox</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo" style="margin-bottom: 16px;">
+            <div class="logo-icon">FB</div>
+            <span>FreshBasket</span>
+          </div>
+          <p>Your everyday grocery store delivering freshness and quality right to your doorstep.</p>
+        </div>
+        <div class="footer-links">
+          <h4 class="footer-h4">Shop</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop All</a></li>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4 class="footer-h4">Support</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="login.html">Login / Signup</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4 class="footer-h4">Contact Us</h4>
+          <ul>
+            <li>📞 +91 98765 43210</li>
+            <li>✉️ support@freshbasket.com</li>
+            <li>📍 123 Market Street, Mumbai, India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 FreshBasket. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="categories.html">Categories</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="cart.html">Cart</a>
+    <a href="wishlist.html">Wishlist</a>
+    <a href="login.html">Account</a>
+  </div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

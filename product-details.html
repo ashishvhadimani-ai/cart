@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details - FreshBasket</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="product-details">
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <div class="logo-icon">FB</div>
+        <span>FreshBasket</span>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="nav-search">
+          <input type="text" placeholder="Search products...">
+        </div>
+        <a href="wishlist.html" class="nav-icon" title="Wishlist">❤️</a>
+        <a href="cart.html" class="nav-icon" title="Cart">🛒</a>
+        <a href="login.html" class="nav-icon" title="Account">👤</a>
+        <button class="nav-mobile-btn" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <span class="cart-count"></span>
+
+  <!-- Product Details -->
+  <section class="section" style="padding-top: 20px;">
+    <div class="container">
+      <div class="product-details">
+        <div class="product-images">
+          <div class="product-main-image">
+            <img id="main-product-image" src="" alt="Product" onerror="this.src='https://via.placeholder.com/500x500?text=Product'">
+          </div>
+          <div class="product-thumbnails" id="product-thumbnails"></div>
+        </div>
+        <div class="product-info-content">
+          <span class="product-category" id="product-category"></span>
+          <h1 id="product-title"></h1>
+          <span class="product-brand" id="product-brand"></span>
+          <span class="product-weight" id="product-weight"></span>
+          <div class="product-rating">
+            <div class="stars" id="product-rating-stars"></div>
+            <span id="product-review-count"></span>
+          </div>
+          <div class="product-pricing">
+            <span class="product-price" id="product-price"></span>
+            <span class="product-original" id="product-original"></span>
+            <span class="product-discount" id="product-discount"></span>
+          </div>
+          <div class="quantity-selector">
+            <label>Quantity</label>
+            <button class="qty-btn" id="qty-minus">−</button>
+            <span class="qty-value" id="qty-value">1</span>
+            <button class="qty-btn" id="qty-plus">+</button>
+          </div>
+          <div class="product-actions">
+            <button class="btn-add-cart" id="add-to-cart-detail">Add to Cart</button>
+            <button class="btn-wishlist-detail" id="wishlist-detail-btn">♡</button>
+          </div>
+          <div class="product-description">
+            <h3>Product Details</h3>
+            <p id="product-description"></p>
+          </div>
+          <div class="product-meta">
+            <div class="meta-item">
+              <span class="label">Brand</span>
+              <span class="value" id="meta-brand"></span>
+            </div>
+            <div class="meta-item">
+              <span class="label">Weight</span>
+              <span class="value" id="meta-weight"></span>
+            </div>
+            <div class="meta-item">
+              <span class="label">Category</span>
+              <span class="value" id="meta-category"></span>
+            </div>
+            <div class="meta-item">
+              <span class="label">Rating</span>
+              <span class="value" id="meta-rating"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recommended Products -->
+      <div style="margin-top: 60px;">
+        <div class="section-title">
+          <h2>Recommended Products</h2>
+          <p>You may also like</p>
+        </div>
+        <div class="product-grid" id="recommended-products"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo" style="margin-bottom: 16px;">
+            <div class="logo-icon">FB</div>
+            <span>FreshBasket</span>
+          </div>
+          <p>Your everyday grocery store delivering freshness and quality right to your doorstep.</p>
+        </div>
+        <div class="footer-links">
+          <h4 class="footer-h4">Shop</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop All</a></li>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4 class="footer-h4">Support</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="login.html">Login / Signup</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4 class="footer-h4">Contact Us</h4>
+          <ul>
+            <li>📞 +91 98765 43210</li>
+            <li>✉️ support@freshbasket.com</li>
+            <li>📍 123 Market Street, Mumbai, India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 FreshBasket. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="categories.html">Categories</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="cart.html">Cart</a>
+    <a href="wishlist.html">Wishlist</a>
+    <a href="login.html">Account</a>
+  </div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

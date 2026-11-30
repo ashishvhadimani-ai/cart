@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wishlist - FreshBasket</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="wishlist">
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <div class="logo-icon">FB</div>
+        <span>FreshBasket</span>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="nav-search">
+          <input type="text" placeholder="Search products...">
+        </div>
+        <a href="wishlist.html" class="nav-icon" title="Wishlist">❤️</a>
+        <a href="cart.html" class="nav-icon" title="Cart">🛒</a>
+        <a href="login.html" class="nav-icon" title="Account">👤</a>
+        <button class="nav-mobile-btn" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <span class="cart-count"></span>
+
+  <!-- Wishlist Page -->
+  <section class="section" style="padding-top: 100px;">
+    <div class="container">
+      <h1 style="margin-bottom: 30px; font-size: 2rem;">My Wishlist</h1>
+
+      <div class="wishlist-empty" id="wishlist-empty" style="display: none;">
+        <div class="empty-icon">❤️</div>
+        <h2>Your wishlist is empty</h2>
+        <p>You haven't added any items to your wishlist yet.</p>
+        <a href="shop.html" class="btn btn-primary">Start Shopping</a>
+      </div>
+
+      <div id="wishlist-content" style="display: none;">
+        <div class="product-grid" id="wishlist-items"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo" style="margin-bottom: 16px;">
+            <div class="logo-icon">FB</div>
+            <span>FreshBasket</span>
+          </div>
+          <p>Your everyday grocery store delivering freshness and quality right to your doorstep.</p>
+        </div>
+        <div class="footer-links">
+          <h4 class="footer-h4">Shop</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop All</a></li>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4 class="footer-h4">Support</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="login.html">Login / Signup</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4 class="footer-h4">Contact Us</h4>
+          <ul>
+            <li>📞 +91 98765 43210</li>
+            <li>✉️ support@freshbasket.com</li>
+            <li>📍 123 Market Street, Mumbai, India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 FreshBasket. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="categories.html">Categories</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="cart.html">Cart</a>
+    <a href="wishlist.html">Wishlist</a>
+    <a href="login.html">Account</a>
+  </div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

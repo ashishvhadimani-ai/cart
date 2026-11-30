@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - FreshBasket</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="checkout">
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <div class="logo-icon">FB</div>
+        <span>FreshBasket</span>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="nav-search">
+          <input type="text" placeholder="Search products...">
+        </div>
+        <a href="wishlist.html" class="nav-icon" title="Wishlist">❤️</a>
+        <a href="cart.html" class="nav-icon" title="Cart">🛒</a>
+        <a href="login.html" class="nav-icon" title="Account">👤</a>
+        <button class="nav-mobile-btn" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <span class="cart-count"></span>
+
+  <!-- Checkout Page -->
+  <section class="section" style="padding-top: 20px;">
+    <div class="container">
+      <div class="checkout-container">
+        <div class="checkout-form">
+          <h2 style="margin-bottom: 24px; font-size: 1.5rem;">Delivery Details</h2>
+          <form id="checkout-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" id="customer-name" placeholder="Enter your full name" required>
+              </div>
+              <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" id="customer-phone" placeholder="Enter your phone number" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Delivery Address</label>
+              <input type="text" id="customer-address" placeholder="Enter your delivery address" required>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Pincode</label>
+                <input type="text" id="customer-pincode" placeholder="Enter pincode" required>
+              </div>
+              <div class="form-group">
+                <label>Landmark (Optional)</label>
+                <input type="text" id="customer-landmark" placeholder="Nearby landmark">
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Delivery Instructions (Optional)</label>
+              <textarea id="customer-instructions" rows="3" placeholder="Any special delivery instructions?"></textarea>
+            </div>
+
+            <div class="payment-methods">
+              <h3 style="margin-bottom: 16px; font-size: 1.1rem;">Payment Method</h3>
+              <label class="payment-option">
+                <input type="radio" name="payment" value="cod" checked>
+                <span>Cash on Delivery</span>
+              </label>
+              <label class="payment-option">
+                <input type="radio" name="payment" value="demo">
+                <span>Demo Payment (No real charges)</span>
+              </label>
+              <div id="payment-info" class="payment-info">
+                <strong>Cash on Delivery:</strong> Pay <span id="payment-amount">₹0</span> when your order is delivered.
+              </div>
+            </div>
+
+            <button type="submit" class="btn-place-order" id="btn-place-order">Place Order</button>
+          </form>
+        </div>
+
+        <div class="order-summary-checkout">
+          <h3 style="margin-bottom: 20px; font-size: 1.25rem;">Order Summary</h3>
+          <div class="summary-items" id="checkout-summary-items"></div>
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="checkout-subtotal">₹0</span>
+          </div>
+          <div class="summary-row">
+            <span>Discount</span>
+            <span id="checkout-discount">-₹0</span>
+          </div>
+          <div class="summary-row">
+            <span>Delivery Charges</span>
+            <span id="checkout-delivery">₹0</span>
+          </div>
+          <div class="summary-row total">
+            <span>Total Amount</span>
+            <span id="checkout-total">₹0</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo" style="margin-bottom: 16px;">
+            <div class="logo-icon">FB</div>
+            <span>FreshBasket</span>
+          </div>
+          <p>Your everyday grocery store delivering freshness and quality right to your doorstep.</p>
+        </div>
+        <div class="footer-links">
+          <h4 class="footer-h4">Shop</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop All</a></li>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4 class="footer-h4">Support</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="login.html">Login / Signup</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4 class="footer-h4">Contact Us</h4>
+          <ul>
+            <li>📞 +91 98765 43210</li>
+            <li>✉️ support@freshbasket.com</li>
+            <li>📍 123 Market Street, Mumbai, India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 FreshBasket. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="categories.html">Categories</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="cart.html">Cart</a>
+    <a href="wishlist.html">Wishlist</a>
+    <a href="login.html">Account</a>
+  </div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

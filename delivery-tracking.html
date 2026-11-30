@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delivery Tracking - FreshBasket</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="tracking">
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <div class="logo-icon">FB</div>
+        <span>FreshBasket</span>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="nav-search">
+          <input type="text" placeholder="Search products...">
+        </div>
+        <a href="wishlist.html" class="nav-icon" title="Wishlist">❤️</a>
+        <a href="cart.html" class="nav-icon" title="Cart">🛒</a>
+        <a href="login.html" class="nav-icon" title="Account">👤</a>
+        <button class="nav-mobile-btn" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <span class="cart-count"></span>
+
+  <!-- Delivery Tracking -->
+  <section class="section" style="padding-top: 60px;">
+    <div class="container">
+      <div class="tracking-container">
+        <h1 style="text-align: center; margin-bottom: 40px; font-size: 2rem;">Track Your Order</h1>
+
+        <div style="text-align: center; margin-bottom: 40px;">
+          <div style="font-size: 1.25rem; font-weight: 600; color: var(--text-charcoal);">Order #<span id="tracking-order-number">--</span></div>
+          <div style="color: var(--text-gray); margin-top: 4px;">FreshBasket Grocery Delivery</div>
+        </div>
+
+        <div class="tracking-step completed">
+          <div class="step-line"></div>
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h4>Order Confirmed</h4>
+            <p>Your order has been confirmed and is being processed.</p>
+          </div>
+        </div>
+
+        <div class="tracking-step completed">
+          <div class="step-line"></div>
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h4>Packed</h4>
+            <p>Your groceries are being packed with care.</p>
+          </div>
+        </div>
+
+        <div class="tracking-step active">
+          <div class="step-line"></div>
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h4>Out for Delivery</h4>
+            <p>Your order is on the way to your address.</p>
+          </div>
+        </div>
+
+        <div class="tracking-step">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h4>Delivered</h4>
+            <p>Your order has been delivered successfully.</p>
+          </div>
+        </div>
+
+        <div style="margin-top: 50px; text-align: center;">
+          <div style="background: var(--primary-green-light); padding: 24px; border-radius: var(--radius-lg); display: inline-block;">
+            <div style="font-size: 0.9rem; color: var(--primary-green-dark);">Delivery Partner</div>
+            <div style="font-size: 1.1rem; font-weight: 700; color: var(--text-charcoal); margin-top: 4px;">FreshBasket Express</div>
+            <div style="font-size: 0.85rem; color: var(--text-gray); margin-top: 8px;">Estimated delivery: Today by 8:00 PM</div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 40px;">
+          <a href="index.html" class="btn btn-outline" style="padding: 12px 24px;">Continue Shopping</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo" style="margin-bottom: 16px;">
+            <div class="logo-icon">FB</div>
+            <span>FreshBasket</span>
+          </div>
+          <p>Your everyday grocery store delivering freshness and quality right to your doorstep.</p>
+        </div>
+        <div class="footer-links">
+          <h4 class="footer-h4">Shop</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop All</a></li>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4 class="footer-h4">Support</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="login.html">Login / Signup</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4 class="footer-h4">Contact Us</h4>
+          <ul>
+            <li>📞 +91 98765 43210</li>
+            <li>✉️ support@freshbasket.com</li>
+            <li>📍 123 Market Street, Mumbai, India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 FreshBasket. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="categories.html">Categories</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="cart.html">Cart</a>
+    <a href="wishlist.html">Wishlist</a>
+    <a href="login.html">Account</a>
+  </div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
